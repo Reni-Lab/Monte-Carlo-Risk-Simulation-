@@ -25,5 +25,3 @@ for sym in selected_symbols:
 
 df = pd.DataFrame(prices).dropna()
 df.to_csv("nsecleandata.csv")
-
-pd.set_option("display.max_rows", None)
